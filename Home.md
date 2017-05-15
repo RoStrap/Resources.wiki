@@ -6,13 +6,13 @@ The [Nevermore Organization][NevermoreOrg] contains lots of useful standalone mo
 
 Nevermore has a long list features, some are in development, and others are fully implemented. These include:
 
-- [x] **OOP** - Nevermore's core components are fully *Object Oriented Programming* ready.
-- [x] **Fast** - Nevermore is coded for optimal efficiency (feel free to submit a pull request if you can make it faster)
+- [x] **Fast** - Nevermore is coded for optimal efficiency.
+- [x] **OOP** - Our core components are fully *Object Oriented Programming* ready.
 - [x] **Tested** - Nevermore is thoroughly tested before each release. It won't break your code.
-- [ ] **Easy Setup** - Nevermore's [installer plugin][NevermoreInstaller] will get Nevermore and the modules you want set up for you.
-- [x] **Light-weight** - Nevermore reuses the same functions for everything, so very little storage is wasted
-- [x] **On-request Loading** - Nevermore will only load the features you use. No more, no less.
-- [x] **Plays well with others** - Nevermore won't interfere with other frameworks or your existing code.
+- [ ] **Easy Setup** - Our [installer plugin][NevermoreInstaller] will get Nevermore set up for you.
+- [x] **Light-weight** - We reuse the same functions for everything, so very little storage is wasted.
+- [x] **On-request Loading** - We will only load the features you use. No more, no less.
+- [x] **Plays well with others** - We won't interfere with other frameworks or your existing code.
 
 [Nevermore]: https://github.com/NevermoreFramework/Nevermore/blob/master/Engine/Nevermore.module.lua
 [NevermoreOrg]: https://github.com/NevermoreFramework
